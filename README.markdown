@@ -15,7 +15,7 @@ This dashboard is perfect for small businesses, sales teams, or even personal pr
 ## Demo
 
 ![Sales Dashboard Demo](Demo/demo.gif)\
-*(Replace* `images/demo.gif` *with an actual GIF or screenshot of the dashboard for better engagement.)*
+
 
 ## Prerequisites
 
